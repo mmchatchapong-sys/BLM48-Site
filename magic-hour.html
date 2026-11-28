@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="nUjG8w2pz2CXK7Uvg8EMmn2S6hvwQOCNbg_IDFtMRcg" />
+  <title>BLM48 3rd Album「Magic Hour」Special Site</title>
+  <meta name="description" content="BLM48 3rd Album「Magic Hour」— 2026.10.31 Release! Music video, release details and specials.">
+  <link rel="icon" type="image/png" href="https://lh3.googleusercontent.com/d/1flevUZLFmIodF1RHG0QgRJkCMpgW1KM7=s1000">
+
+  <link href="https://fonts.googleapis.com/css?family=Comfortaa:300,400,700" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=K2D:wght@300;400;500;600;700;800&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body.mh-body { overflow-x: hidden; -webkit-font-smoothing: antialiased; background: #1a0306; }
+
+    /* Album special site, same layout as rapsodi.html: key visual, a sticky
+       Music Video / Product / Special bar, then one section each.
+       Colours come from the Magic Hour artwork: rose-garden crimson,
+       near-black wine and the silver of the title lettering. */
+    .mh-page {
+      --wine: #1a0306;
+      --wine-2: #2a070b;
+      --crimson: #7a0f19;
+      --rose: #b3202c;
+      --silver: #e6e2e3;
+      --silver-soft: #b9adaf;
+      --line: rgba(230, 226, 227, 0.16);
+      background: var(--wine); color: var(--silver);
+    }
+    .mh-inner { width: min(1000px, calc(100% - 32px)); margin: 0 auto; }
+    /* the ornate silver lettering of the Magic Hour logo */
+    .mh-deco {
+      font-family: 'Cinzel Decorative', serif; font-weight: 700; letter-spacing: 0.02em;
+      background: linear-gradient(180deg, #ffffff 0%, #d9d4d6 40%, #8f8689 58%, #f4f1f2 78%, #b4abae 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.35));
+    }
+    .mh-script { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; }
+
+    /* header over the dark page: white logo and menu lines, and a wine (not white) scroll backing */
+    .mh-body .site-header .site-logo { color: #fff; }
+    .mh-body .site-header .drawer-btn span { background: #fff; }
+    .mh-body .site-header.is-scrolled { background: rgba(26, 3, 6, 0.9); }
+
+    /* ---------- Key visual ---------- */
+    .mh-kv { position: relative; overflow: hidden; padding: calc(var(--header-h) + 10px) 0 clamp(60px, 8vw, 100px); isolation: isolate; }
+    .mh-kv-bg { position: absolute; inset: 0; z-index: -1; }
+    .mh-kv-bg img { width: 100%; height: 100%; object-fit: cover; display: block; filter: blur(6px) brightness(0.45) saturate(1.1); transform: scale(1.08); }
+    .mh-kv-bg::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26, 3, 6, 0.2) 0%, rgba(26, 3, 6, 0.55) 60%, var(--wine) 100%); }
+    .mh-kv-art { width: min(1200px, calc(100% - 32px)); margin: 0 auto; border-radius: 14px; overflow: hidden; box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55); outline: 1px solid rgba(230, 226, 227, 0.18); outline-offset: -1px; }
+    .mh-kv-art img { display: block; width: 100%; height: auto; aspect-ratio: 2000 / 533; object-fit: cover; }
+    .mh-kv-copy { text-align: center; margin-top: clamp(34px, 5vw, 56px); }
+    .mh-kv-copy h1 { font-size: clamp(52px, 10vw, 118px); line-height: 1.02; }
+    .mh-kv-copy h1 span { display: block; }
+    .mh-kv-badge { display: inline-block; margin-top: 22px; padding: 7px 28px; border: 1px solid var(--silver-soft); border-radius: 999px; font-size: clamp(14px, 1.8vw, 18px); letter-spacing: 0.06em; color: var(--silver); }
+    .mh-kv-date { margin-top: 14px; font-family: var(--font-display); font-size: clamp(22px, 3.6vw, 38px); letter-spacing: 0.12em; color: #fff; }
+
+    /* ---------- Sticky section bar ---------- */
+    .mh-nav { position: sticky; top: var(--header-h, 64px); z-index: 50; background: rgba(26, 3, 6, 0.88); backdrop-filter: blur(8px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .mh-nav ul { list-style: none; display: flex; justify-content: center; gap: clamp(22px, 6vw, 70px); padding: 16px 0; }
+    .mh-nav a { font-family: var(--font-display); font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--silver); text-decoration: none; padding-bottom: 4px; border-bottom: 1px solid transparent; transition: border-color 0.2s; }
+    .mh-nav a:hover, .mh-nav a.is-current { border-bottom-color: var(--rose); }
+
+    /* ---------- Shared section heading ---------- */
+    .mh-sec { padding: clamp(80px, 11vw, 130px) 0; scroll-margin-top: 110px; }
+    .mh-sec.is-deep { background: radial-gradient(120% 80% at 50% 0%, #3a0910 0%, var(--wine-2) 55%, var(--wine) 100%); }
+    .mh-head { text-align: center; margin-bottom: clamp(40px, 6vw, 60px); }
+    .mh-head .mh-deco { display: block; font-size: clamp(36px, 6vw, 58px); line-height: 1.1; }
+    .mh-head h2 { margin-top: 10px; font-family: var(--font-display); font-weight: 400; font-size: 12px; letter-spacing: 0.4em; text-transform: uppercase; color: var(--silver-soft); }
+    .mh-head h2::before, .mh-head h2::after { content: '\2766'; display: inline-block; margin: 0 14px; color: var(--rose); letter-spacing: 0; }
+
+    /* ---------- Music video ---------- */
+    .mh-mv { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #000; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); outline: 1px solid var(--line); }
+    .mh-mv iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .mh-mv-cap { text-align: center; margin-top: 22px; font-size: 15px; letter-spacing: 0.04em; color: #fff; }
+    .mh-mv-cap small { display: block; margin-top: 6px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--silver-soft); }
+
+    /* ---------- Product ---------- */
+    .mh-product { display: grid; grid-template-columns: minmax(0, 400px) 1fr; gap: clamp(30px, 6vw, 70px); align-items: start; }
+    .mh-cover { aspect-ratio: 1; border-radius: 10px; overflow: hidden; background: var(--crimson); box-shadow: 0 22px 50px rgba(0, 0, 0, 0.5); outline: 1px solid var(--line); }
+    .mh-cover img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; display: block; }
+    .mh-type { display: inline-block; padding: 4px 16px; border-radius: 999px; background: var(--rose); color: #fff; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; }
+    .mh-product h3 { margin: 16px 0 6px; font-size: clamp(30px, 4vw, 40px); }
+    .mh-spec { margin: 22px 0 30px; border-top: 1px solid var(--line); }
+    .mh-spec div { display: grid; grid-template-columns: 130px 1fr; gap: 10px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: #fff; }
+    .mh-spec dt { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--silver-soft); padding-top: 2px; }
+    .mh-tracks-ttl { font-family: var(--font-display); font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--silver-soft); margin-bottom: 10px; }
+    .mh-tracks { list-style: none; counter-reset: trk; }
+    .mh-tracks li { counter-increment: trk; display: flex; gap: 18px; align-items: baseline; padding: 10px 0; border-bottom: 1px dashed var(--line); font-size: 15px; color: #fff; }
+    .mh-tracks li::before { content: counter(trk, decimal-leading-zero); font-family: var(--font-display); font-size: 12px; color: var(--rose); }
+    .mh-tracks li small { margin-left: auto; font-size: 11px; letter-spacing: 0.12em; color: var(--silver-soft); }
+    .mh-note { margin-top: 12px; font-size: 12px; color: var(--silver-soft); }
+    .mh-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .mh-btn {
+      display: inline-flex; align-items: center; gap: 10px; padding: 14px 28px; border-radius: 999px;
+      background: var(--rose); color: #fff; text-decoration: none; font-size: 13px; letter-spacing: 0.08em;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .mh-btn:hover { transform: translateY(-2px); background: #9a1a25; }
+    .mh-btn.is-ghost { background: transparent; color: var(--silver); border: 1px solid var(--silver-soft); }
+    .mh-btn.is-ghost:hover { background: rgba(230, 226, 227, 0.08); }
+    @media (max-width: 760px) {
+      .mh-product { grid-template-columns: 1fr; }
+      .mh-cover { width: min(340px, 100%); margin: 0 auto; }
+      .mh-spec div { grid-template-columns: 110px 1fr; }
+    }
+
+    /* ---------- Special ---------- */
+    .mh-specials { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .mh-card {
+      display: flex; flex-direction: column; padding: 30px 26px 26px; border-radius: 14px;
+      background: linear-gradient(180deg, rgba(122, 15, 25, 0.28), rgba(26, 3, 6, 0.6));
+      border: 1px solid var(--line); text-decoration: none; color: var(--silver);
+      transition: transform 0.25s, border-color 0.25s;
+    }
+    a.mh-card:hover { transform: translateY(-4px); border-color: rgba(230, 226, 227, 0.4); }
+    .mh-card i { font-size: 22px; color: var(--rose); margin-bottom: 16px; }
+    .mh-card small { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--silver-soft); }
+    .mh-card h3 { margin: 8px 0 10px; font-size: 16px; font-weight: 700; line-height: 1.5; color: #fff; }
+    .mh-card p { font-size: 13px; line-height: 1.8; color: var(--silver-soft); flex: 1; }
+    .mh-card .mh-more { margin-top: 18px; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--silver); }
+    .mh-card .mh-more::after { content: ' \2192'; }
+    @media (max-width: 860px) { .mh-specials { grid-template-columns: 1fr; } }
+
+    .mh-back { text-align: center; padding: 0 0 clamp(70px, 9vw, 100px); background: var(--wine); }
+    .mh-back .more-link a { color: var(--silver); font-size: 11px; }
+    .mh-back .more-link a::after { background: var(--silver-soft); }
+
+    /* falling rose petals over the key visual */
+    .mh-petals { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+    .mh-petals i {
+      position: absolute; top: -40px; width: 12px; height: 9px; border-radius: 80% 0 80% 0;
+      background: radial-gradient(circle at 30% 30%, #d7323f, #6d0a13); opacity: 0.85;
+      animation: mh-fall linear infinite;
+    }
+    @keyframes mh-fall {
+      0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+      100% { transform: translate3d(var(--dx, 60px), 110vh, 0) rotate(540deg); }
+    }
+    @media (prefers-reduced-motion: reduce) { .mh-petals { display: none; } }
+  </style>
+</head>
+<body class="mh-body">
+
+  <div id="site-header"></div>
+  <script src="assets/js/nav.js"></script>
+
+  <main class="mh-page">
+
+    <section class="mh-kv">
+      <div class="mh-kv-bg" aria-hidden="true"><img src="assets/img/hero/magic-hour-kv.jpg" alt=""></div>
+      <div class="mh-petals" id="mhPetals" aria-hidden="true"></div>
+      <div class="mh-kv-art">
+        <img src="assets/img/hero/magic-hour.webp" alt="BLM48 3rd Album「Magic Hour」key visual">
+      </div>
+      <div class="mh-kv-copy">
+        <h1 class="mh-deco"><span>Magic</span><span>Hour</span></h1>
+        <p class="mh-kv-badge mh-script">BLM48 3rd Album</p>
+        <p class="mh-kv-date">2026.10.31 Release!</p>
+      </div>
+    </section>
+
+    <nav class="mh-nav" aria-label="Magic Hour sections">
+      <ul>
+        <li><a href="#mv">Music Video</a></li>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#special">Special</a></li>
+      </ul>
+    </nav>
+
+    <section class="mh-sec is-deep" id="mv">
+      <div class="mh-inner">
+        <div class="mh-head reveal">
+          <span class="mh-deco">Music Video</span>
+          <h2>Magic Hour</h2>
+        </div>
+        <div class="mh-mv reveal">
+          <iframe src="https://www.youtube-nocookie.com/embed/da0Pej5BXOw" title="【Thai ver.】Magic Hour - JKT48 / BLM48" loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <p class="mh-mv-cap reveal">【Thai ver.】Magic Hour<small>JKT48 / BLM48 · 3rd Album</small></p>
+      </div>
+    </section>
+
+    <section class="mh-sec" id="product">
+      <div class="mh-inner">
+        <div class="mh-head reveal">
+          <span class="mh-deco">Product</span>
+          <h2>Release Information</h2>
+        </div>
+        <div class="mh-product">
+          <div class="mh-cover reveal">
+            <img src="assets/img/hero/magic-hour-kv.jpg" alt="「Magic Hour」key art">
+          </div>
+          <div class="reveal reveal-1">
+            <span class="mh-type">3rd Album</span>
+            <h3 class="mh-deco">Magic Hour</h3>
+            <dl class="mh-spec">
+              <div><dt>Release</dt><dd>2026.10.31</dd></div>
+              <div><dt>Type</dt><dd>3rd Album</dd></div>
+              <div><dt>Artist</dt><dd>BLM48</dd></div>
+            </dl>
+            <p class="mh-tracks-ttl">Tracklist</p>
+            <ol class="mh-tracks">
+              <li>Magic Hour <small>Thai ver.</small></li>
+              <li>Rapsodi <small>c/w</small></li>
+            </ol>
+            <p class="mh-note">More tracks to be announced.</p>
+            <div class="mh-actions">
+              <a class="mh-btn" href="https://youtu.be/da0Pej5BXOw" target="_blank" rel="noopener"><i class="fab fa-youtube" aria-hidden="true"></i> Watch on YouTube</a>
+              <a class="mh-btn is-ghost" href="discography">Discography</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mh-sec is-deep" id="special">
+      <div class="mh-inner">
+        <div class="mh-head reveal">
+          <span class="mh-deco">Special</span>
+          <h2>Related Contents</h2>
+        </div>
+        <div class="mh-specials">
+          <a class="mh-card reveal" href="https://youtu.be/da0Pej5BXOw" target="_blank" rel="noopener">
+            <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
+            <small>2026.10.31 · Music Video</small>
+            <h3>【Thai ver.】Magic Hour</h3>
+            <p>The title song of the 3rd album, now on BLM48's YouTube channel.</p>
+            <span class="mh-more">Watch</span>
+          </a>
+          <a class="mh-card reveal reveal-1" href="rapsodi">
+            <i class="fas fa-ring" aria-hidden="true"></i>
+            <small>2026.09.26 · Special Song</small>
+            <h3>「Rapsodi」Special Site</h3>
+            <p>The special song included on the 3rd album as a coupling track.</p>
+            <span class="mh-more">Visit</span>
+          </a>
+          <a class="mh-card reveal reveal-2" href="https://youtu.be/euoIySADf2c" target="_blank" rel="noopener">
+            <i class="fas fa-heart" aria-hidden="true"></i>
+            <small>2026.08.16 · Pre-release</small>
+            <h3>「Suki-ish」Promotional Video</h3>
+            <p>The pre-release song leading into the 3rd album.</p>
+            <span class="mh-more">Watch</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="mh-back"><p class="more-link" style="justify-content:center"><a href="home">Back to Home</a></p></div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script>
+    // Underline the section bar link for whichever section is on screen.
+    (function () {
+      var links = Array.from(document.querySelectorAll('.mh-nav a'));
+      if (!('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          links.forEach(function (a) { a.classList.toggle('is-current', a.getAttribute('href') === '#' + e.target.id); });
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      ['mv', 'product', 'special'].forEach(function (id) { io.observe(document.getElementById(id)); });
+    })();
+
+    // A light fall of rose petals across the key visual.
+    (function () {
+      var box = document.getElementById('mhPetals');
+      if (!box || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var html = '';
+      for (var i = 0; i < 18; i++) {
+        var size = 8 + Math.random() * 9;
+        html += '<i style="left:' + (Math.random() * 100).toFixed(1) + '%;width:' + size.toFixed(0) + 'px;height:' + (size * 0.75).toFixed(0) +
+          'px;--dx:' + (Math.random() * 160 - 40).toFixed(0) + 'px;animation-duration:' + (9 + Math.random() * 9).toFixed(1) +
+          's;animation-delay:-' + (Math.random() * 18).toFixed(1) + 's"></i>';
+      }
+      box.innerHTML = html;
+    })();
+  </script>
+</body>
+</html>

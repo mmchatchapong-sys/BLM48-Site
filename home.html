@@ -18,36 +18,34 @@
     html, body { overflow-x: clip; }
     body.home-page { padding-top: 0; -webkit-font-smoothing: antialiased; }
 
-    /* ---------- 1. KEY VISUAL: full-screen band-yellow stage ---------- */
+    /* ---------- 1. KEY VISUAL: full-screen Magic Hour stage ---------- */
     .kv {
       position: relative; height: 100svh; min-height: 560px; overflow: hidden;
-      background: linear-gradient(180deg, #ffe16b 0%, #ffe680 55%, #fff4c4 100%);
+      background: #2a0508;
     }
-    .kv-logo { position: absolute; z-index: 3; top: 12vh; left: 50%; transform: translateX(-50%); text-align: center; white-space: nowrap; }
-    .kv-logo h1 { font-size: clamp(64px, 8.4vw, 124px); line-height: 1; color: #fff; }
+    /* the Magic Hour artwork fills the stage; a dark veil at the top and
+       bottom keeps the white logo and scroll line readable */
+    .kv-bg { position: absolute; inset: 0; z-index: 1; display: block; }
+    .kv-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; display: block; animation: kv-zoom 8s ease-out both; }
+    .kv-bg::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(180deg, rgba(25, 2, 5, 0.6) 0%, rgba(25, 2, 5, 0.1) 38%, rgba(25, 2, 5, 0) 60%, rgba(25, 2, 5, 0.55) 100%);
+    }
+    .kv-logo { position: absolute; z-index: 3; top: 12vh; left: 50%; transform: translateX(-50%); text-align: center; white-space: nowrap; pointer-events: none; }
+    .kv-logo h1 { font-size: clamp(64px, 8.4vw, 124px); line-height: 1; color: #fff; text-shadow: 0 4px 30px rgba(0, 0, 0, 0.35); }
     .kv-logo > span { display: block; margin-top: 18px; font-size: 11px; letter-spacing: 0.2em; color: rgba(255, 255, 255, 0.95); }
-    /* the banner pictures take turns here, cross-fading one into the next */
-    .kv-visual {
-      position: absolute; z-index: 2; left: 50%; top: clamp(250px, 36vh, 340px); transform: translateX(-50%);
-      height: calc(100% - clamp(250px, 36vh, 340px) - 110px); max-width: 86vw; aspect-ratio: 1445 / 820;
-      border-radius: 20px; overflow: hidden; box-shadow: 0 24px 50px rgba(150, 110, 0, 0.18);
-    }
-    .kv-visual[hidden] { display: none; }
-    .kv-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease; }
-    .kv-slide.is-on { opacity: 1; z-index: 1; }
-    .kv-slide img { width: 100%; height: 100%; object-fit: cover; display: block; transform: scale(1.04); transition: transform 6s ease-out; }
-    .kv-slide.is-on img { transform: scale(1); }
     .kv-scroll { position: absolute; z-index: 3; left: 50%; bottom: 0; width: 1px; height: 80px; background: rgba(255, 255, 255, 0.5); overflow: hidden; }
     .kv-scroll::after { content: ''; position: absolute; left: 0; top: -80px; width: 1px; height: 80px; background: #fff; animation: kv-scroll 2s ease-in-out infinite; }
     @keyframes kv-scroll { to { top: 80px; } }
     .kv-logo { animation: kv-fade 1.4s ease-out both; }
-    .kv-visual { animation: kv-rise 1.4s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both; }
     @keyframes kv-fade { from { opacity: 0; } to { opacity: 1; } }
-    @keyframes kv-rise { from { opacity: 0; transform: translate(-50%, 30px); } to { opacity: 1; transform: translate(-50%, 0); } }
+    @keyframes kv-zoom { from { transform: scale(1.06); } to { transform: scale(1); } }
+    /* menu lines turn white while they sit over the dark artwork */
+    .home-page .site-header.is-hero .drawer-btn span { background: #fff; }
     @media (max-width: 760px) {
       .kv-logo { top: 16vh; }
-      .kv-visual { top: 38vh; height: auto; width: 88vw; }
     }
+    @media (prefers-reduced-motion: reduce) { .kv-bg img { animation: none; } }
 
     /* ---------- 2. BANNER SLIDER ---------- */
     .bnr { padding: 50px 0; overflow: hidden; }
@@ -109,11 +107,12 @@
     .yt .more-link a { text-transform: none; letter-spacing: 0.2em; }
 
     /* ---------- 6. footer extras (moved into the shared footer by nav.js) ---------- */
-    .foot-bnr { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px 10px; margin-bottom: 40px; }
-    .foot-bnr a { display: block; aspect-ratio: 2048 / 546; overflow: hidden; background: var(--blm-paper-soft); transition: opacity 0.2s; }
+    /* tiles keep a quarter-row width and sit centred, however many there are */
+    .foot-bnr { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px; margin-bottom: 40px; }
+    .foot-bnr a { flex: 0 0 calc((100% - 30px) / 4); display: block; aspect-ratio: 2048 / 546; overflow: hidden; background: var(--blm-paper-soft); transition: opacity 0.2s; }
     .foot-bnr a:hover { opacity: 0.75; }
     .foot-bnr img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    @media (max-width: 760px) { .foot-bnr { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 760px) { .foot-bnr a { flex-basis: calc((100% - 10px) / 2); } }
     .group-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 14px; margin: 0 auto 40px; max-width: 760px; }
     .group-row a { opacity: 0.75; transition: opacity 0.2s; }
     .group-row a:hover { opacity: 1; }
@@ -128,11 +127,13 @@
 
   <!-- 1. KEY VISUAL -->
   <section class="kv">
+    <a class="kv-bg" href="magic-hour" aria-label="Magic Hour — BLM48 3rd Album special site">
+      <img src="assets/img/hero/magic-hour-kv.jpg" alt="" fetchpriority="high">
+    </a>
     <div class="kv-logo">
       <h1><span class="wordmark" role="img" aria-label="BLM48"></span></h1>
       <span>Official Site</span>
     </div>
-    <div class="kv-visual" id="kvVisual" hidden></div>
     <span class="kv-scroll" aria-hidden="true"></span>
   </section>
 
@@ -187,7 +188,9 @@
   <div id="site-footer">
     <div class="footer-slot">
       <div class="foot-bnr" id="linkBannersGrid">
+        <!-- NPT48 banner hidden for now; restore this line to bring it back:
         <a href="https://npt48.vercel.app/" target="_blank" rel="noopener"><img src="assets/img/banner-npt48.webp" alt="NPT48 Official Web Site" loading="lazy"></a>
+        -->
       </div>
       <div class="group-row" aria-label="AKB48 Group">
         <a href="https://www.akb48.co.jp/" target="_blank" rel="noopener"><img src="https://s.akb48.co.jp/v2/index/img/g_akb48.png?ver=53" alt="AKB48"></a>
@@ -378,12 +381,8 @@
     // Banners that point at this site's own pages open in place; other sites get a new tab.
     const newTab = link => /^https?:/i.test(link || '') ? 'target="_blank" rel="noopener"' : '';
 
-    // The key visual cycles the HeroBanner pictures; the strip below it shows the PromoBanners.
+    // The strip under the key visual shows the PromoBanners.
     async function renderBanners() {
-      let heroRows = [];
-      try { heroRows = await BLM48Data.fetchSheet('HeroBanner'); } catch (err) { heroRows = []; }
-      if (heroRows.length) renderKeyVisual(heroRows);
-
       let rows = [];
       try { rows = await BLM48Data.fetchSheet('PromoBanners'); } catch (err) { rows = []; }
       if (!rows.length) { document.getElementById('bnrSection').hidden = true; return; }
@@ -413,31 +412,11 @@
       dots.forEach((d, i) => d.addEventListener('click', () => swiper.slideToLoop(i)));
     }
 
-    // Key visual: the HeroBanner pictures taking turns (cross-fade every 5s);
-    // each one links where its banner does.
-    function renderKeyVisual(rows) {
-      const box = document.getElementById('kvVisual');
-      box.innerHTML = rows.map((item, i) => `
-        <a class="kv-slide${i === 0 ? ' is-on' : ''}" href="${item.link || '#'}" ${newTab(item.link)} aria-label="${item.title || 'BLM48'}">
-          <img src="${BLM48Data.driveImg(item.image || item.thumbnail)}" alt="" onerror="BLM48Data.imgRetry(this, 'https://via.placeholder.com/1445x820?text=BLM48')">
-        </a>
-      `).join('');
-      box.hidden = false;
-      const slides = Array.from(box.children);
-      if (slides.length < 2 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      let current = 0;
-      setInterval(() => {
-        slides[current].classList.remove('is-on');
-        current = (current + 1) % slides.length;
-        slides[current].classList.add('is-on');
-      }, 5000);
-    }
-
     async function renderLinkBanners() {
       const gridEl = document.getElementById('linkBannersGrid');
       let rows = [];
       try { rows = await BLM48Data.fetchSheet('LinkBanners'); } catch (err) { rows = []; }
-      // The NPT48 banner is fixed in the markup as the first tile; sheet banners follow it.
+      // Sheet banners are appended after any tile fixed in the markup (the NPT48 one is commented out for now).
       if (!rows.length) return;
       gridEl.insertAdjacentHTML('beforeend', rows.map(item => `
         <a href="${item.link || '#'}" ${item.link ? 'target="_blank" rel="noopener"' : ''}>

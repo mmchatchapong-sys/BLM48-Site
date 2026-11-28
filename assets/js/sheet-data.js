@@ -17,7 +17,7 @@ window.BLM48_STATIC_SHEETS = {
   ],
   // Promo strip under the key visual (Home): the four wide 2000x533 banners.
   PromoBanners: [
-    {"image":"assets/img/hero/rapsodi.webp","title":"Rapsodi — BLM48 Special Song","subtitle":"","link":"rapsodi","ggDrive":""},
+    {"image":"assets/img/hero/magic-hour.webp","title":"Magic Hour — BLM48 3rd Album","subtitle":"","link":"magic-hour","ggDrive":""},
     {"image":"assets/img/hero/official-shop.webp","title":"BLM48 Official Shop","subtitle":"","link":"https://blm48-membership.vercel.app/shop","ggDrive":""},
     {"image":"assets/img/hero/fanclub-membership.webp","title":"BLM48 Official Fan Club — now accepting new memberships","subtitle":"","link":"app","ggDrive":""},
     {"image":"assets/img/hero/official-app.webp","title":"BLM48 Official App has arrived","subtitle":"","link":"app-introduction","ggDrive":""}
@@ -60,6 +60,7 @@ window.BLM48_STATIC_SHEETS = {
     {"category":"single","kicker":"1st Single","kickerStyle":"outline","date":"2023-03-14","title":"ดีอะ - D.AAA","coverImage":"https://lh3.googleusercontent.com/d/1Y4osXIzBhSAAt2IVsn_9GNRmHR7HN3uN=s1000","link":"https://www.youtube.com/playlist?list=PLIZN3HRIc9-AVOTfFixnfvl83Bcw3R-Hg","catalogNo":"BLM48-001","tracks":"1. ดีอะ\n2. Only Today"}
   ],
   Movie: [
+    {"date":"2026-10-31","note":"3rd album lead song","title":"「Magic Hour (Thai ver.)」 Music Video","thumbnail":"https://i.ytimg.com/vi/da0Pej5BXOw/maxresdefault.jpg","link":"https://youtu.be/da0Pej5BXOw"},
     {"date":"2026-10-04","note":"special tracks","title":"「มปร. (It's OK.)」 Promotional Video","thumbnail":"https://lh3.googleusercontent.com/d/1_YU62p83JdEfJtzyMEnF_0iCWyHmQbVq=s1000","link":"https://youtu.be/gxRNWB1iBJA?si=D0nYYlM6NUCpZvDE"},    
     {"date":"2026-09-26","note":"special song & 3rd album c/w","title":"「Rapsodi」 Promotional Video","thumbnail":"https://lh3.googleusercontent.com/d/1w76J_EDRQBmuxedSm7NkJ6kLL4WCn6J9=s1000","link":"https://youtu.be/g-IiXvDfBRg"},    
     {"date":"2026-09-05","note":"5th gen debut song","title":"「NEW SHIP」 Music Video","thumbnail":"https://lh3.googleusercontent.com/d/17_oA1gsb5v8B3OdnAqhy_RWaGrrYh-QK=s1000","link":"https://youtu.be/z8E1PEdRCac?si=qQOS7Hhnu_T71vVJ"},
