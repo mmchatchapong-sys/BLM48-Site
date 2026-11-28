@@ -28,6 +28,8 @@ window.BLM48_STATIC_SHEETS = {
     {"image":"assets/img/banner-official-shop.webp","link":"https://blm48-membership.vercel.app/shop","title":"BLM48 Official Shop","ggDrive":""}
   ],
   Discography: [
+    {"category":"album","kicker":"3rd Album","kickerStyle":"gold","date":"2026-11-20","title":"Magic Hour","coverImage":"assets/img/disco/magic-hour-3rd-album.webp","link":"https://youtube.com/playlist?list=PLbTyHE5phlno&si=XmZsQcOSyIbrn8Cz","catalogNo":"BLM48-032","tracks":"1. Magic Hour"},
+    {"category":"album","kicker":"Digital","kickerStyle":"gold","date":"2026-10-30","title":"Magic Hour","coverImage":"assets/img/disco/magic-hour-digital.webp","link":"https://youtube.com/playlist?list=PLRWfFZeZal1A&si=gAp7R1dW4Kf5vsPb","catalogNo":"BLM48-031","tracks":"1. Magic Hour"},
     {"category":"concert","kicker":"Concert","kickerStyle":"live","date":"2026-09-26","title":"BLM48 & NPT48 Concert This Letter Says <Marry Me>","coverImage":"https://lh3.googleusercontent.com/d/1ldpEY5sgtfoJP-gzqcsoh8dTIjjrD8jD=s1000","link":"","catalogNo":"BLM48-030","tracks":""},
     {"category":"special","kicker":"Special Song","kickerStyle":"gold","date":"2026-09-26","title":"Rapsodi","coverImage":"https://lh3.googleusercontent.com/d/1TMm-8nP3gXMmO7Dz90hFaAVyEQg18ka4=s1000","link":"https://www.youtube.com/playlist?list=PLHVDYyubKdY8","catalogNo":"BLM48-029","tracks":"1. Rapsodi"},
     {"category":"single","kicker":"5TH GEN DEBUT","kickerStyle":"outline","date":"2026-09-05","title":"New Ship","coverImage":"https://lh3.googleusercontent.com/d/1NlFzsvfhexq2-XqMkcbC9QjyX_zdFEv-=s1000","link":"https://youtube.com/playlist?list=PLY9AR7rXs7VQ&si=QQ1a_wG3OcdBcRjA","catalogNo":"BLM48-028","tracks":"1. New Ship"},
