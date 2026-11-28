@@ -41,6 +41,7 @@
   --blm-cat-album: var(--cat-mint);
   --blm-cat-special: var(--cat-sky);
   --blm-cat-concert: var(--cat-purple);
+  --blm-cat-digital: var(--cat-blue);
 
   --font-display: 'Comfortaa', 'K2D', sans-serif;
   --font-body: 'Comfortaa', 'K2D', sans-serif;

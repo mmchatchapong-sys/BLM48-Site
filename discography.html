@@ -23,10 +23,12 @@
     .cat-tabs label[for="album"] { --tag: var(--blm-cat-album); }
     .cat-tabs label[for="special"] { --tag: var(--blm-cat-special); }
     .cat-tabs label[for="concert"] { --tag: var(--blm-cat-concert); }
+    .cat-tabs label[for="digital"] { --tag: var(--blm-cat-digital); }
     #all:checked ~ .cat-tabs label[for="all"],
     #single:checked ~ .cat-tabs label[for="single"],
     #album:checked ~ .cat-tabs label[for="album"],
     #special:checked ~ .cat-tabs label[for="special"],
+    #digital:checked ~ .cat-tabs label[for="digital"],
     #concert:checked ~ .cat-tabs label[for="concert"] { border-bottom-color: currentColor; }
     .disco-filter input:focus-visible ~ .cat-tabs { outline: 1px dotted var(--blm-ink-faint); outline-offset: 6px; }
 
@@ -39,6 +41,7 @@
     #album:checked ~ .disco-grid .cat-album { display: block; }
     #special:checked ~ .disco-grid .cat-special { display: block; }
     #concert:checked ~ .disco-grid .cat-concert { display: block; }
+    #digital:checked ~ .disco-grid .cat-digital { display: block; }
 
     .cover-link { display: block; text-decoration: none; color: inherit; }
     .cover-box { width: 100%; aspect-ratio: 1; overflow: hidden; background: var(--blm-paper-soft); margin-bottom: 14px; }
@@ -49,6 +52,7 @@
     .cat-album .cat-box { --tag: var(--blm-cat-album); }
     .cat-special .cat-box { --tag: var(--blm-cat-special); }
     .cat-concert .cat-box { --tag: var(--blm-cat-concert); }
+    .cat-digital .cat-box { --tag: var(--blm-cat-digital); }
     .title { font-family: var(--font-body); font-size: 13.5px; font-weight: 400; line-height: 1.6; }
   </style>
 </head>
@@ -67,6 +71,7 @@
         <input type="radio" id="album" name="disco_cat">
         <input type="radio" id="special" name="disco_cat">
         <input type="radio" id="concert" name="disco_cat">
+        <input type="radio" id="digital" name="disco_cat">
 
         <div class="cat-tabs">
             <label for="all">All</label>
@@ -74,6 +79,7 @@
             <label for="album">Album</label>
             <label for="special">Special</label>
             <label for="concert">Concert</label>
+            <label for="digital">Digital</label>
         </div>
 
         <div class="disco-grid" id="discoGrid">
