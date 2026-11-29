@@ -18,14 +18,14 @@ window.BLM48_STATIC_SHEETS = {
   // Promo strip under the key visual (Home): the four wide 2000x533 banners.
   PromoBanners: [
     {"image":"assets/img/hero/magic-hour.webp","title":"Magic Hour — BLM48 3rd Album","subtitle":"","link":"magic-hour","ggDrive":""},
-    {"image":"assets/img/hero/official-shop.webp","title":"BLM48 Official Shop","subtitle":"","link":"https://blm48-membership.vercel.app/shop","ggDrive":""},
+    {"image":"assets/img/hero/official-shop.webp","title":"BLM48 Official Shop","subtitle":"","link":"https://blooming48-memberships.vercel.app/shop","ggDrive":""},
     {"image":"assets/img/hero/fanclub-membership.webp","title":"BLM48 Official Fan Club — now accepting new memberships","subtitle":"","link":"app","ggDrive":""},
     {"image":"assets/img/hero/official-app.webp","title":"BLM48 Official App has arrived","subtitle":"","link":"app-introduction","ggDrive":""}
   ],
   LinkBanners: [
     {"image":"https://lh3.googleusercontent.com/d/1NMgPrz7lKM1GICLBpHS2v4ji3LGrjOex=s1000","link":"https://www.youtube.com/@blm48official","title":"","ggDrive":"https://drive.google.com/file/d/1NMgPrz7lKM1GICLBpHS2v4ji3LGrjOex/view?usp=drive_link"},
     {"image":"https://lh3.googleusercontent.com/d/1-fTdfoXaYSZCqRgzxQ0Dvl6P3RsrFEvd=s1000","link":"https://www.instagram.com/blm48thecampus/","title":"","ggDrive":"https://drive.google.com/file/d/1-fTdfoXaYSZCqRgzxQ0Dvl6P3RsrFEvd/view?usp=drive_link"},
-    {"image":"assets/img/banner-official-shop.webp","link":"https://blm48-membership.vercel.app/shop","title":"BLM48 Official Shop","ggDrive":""}
+    {"image":"assets/img/banner-official-shop.webp","link":"https://blooming48-memberships.vercel.app/shop","title":"BLM48 Official Shop","ggDrive":""}
   ],
   Discography: [
     {"category":"album","kicker":"3rd Album","kickerStyle":"gold","date":"2026-11-20","title":"Magic Hour","coverImage":"assets/img/disco/magic-hour-3rd-album.webp","link":"https://youtube.com/playlist?list=PLbTyHE5phlno&si=XmZsQcOSyIbrn8Cz","catalogNo":"BLM48-032","tracks":"1. Magic Hour\n2. Rapsodi\n3. New Ship\n4. Suki-ish\n5. Sustainable\n6. Kimi wa Motto Dekiru\n7. Dakishimecha Ikenai - กอดเธอไม่ได้หรอก\n8. Celebration\n9. Bingo!\n10. Sekai no Hito e - ถึงบรรเลง..ถ้อยเพลงของเรา\n11. Eien Pressure - ผูกพันนิรันดร์\n12. Oh my pumpkin!\n13. Flying Get\n14. Mirai to wa?\n15. Sakura, Minna de Tabeta - ซากุระแห่งความทรงจำ\n16. BORDERLESS\n17. Seishun no Deadline - 青春のデッドライン"},

@@ -20,8 +20,8 @@
     // { href: 'cafe', page: 'cafe', label: 'Cafe' },
     { href: 'token', page: 'token', label: 'Token' },
     { href: 'app', page: 'app', label: 'Fan Club' },
-    { href: 'https://blm48-membership.vercel.app/', page: '', label: 'Membership' },
-    { href: 'https://blm48-membership.vercel.app/shop', page: '', label: 'Official Shop' }
+    { href: 'https://blooming48-memberships.vercel.app/', page: '', label: 'Membership' },
+    { href: 'https://blooming48-memberships.vercel.app/shop', page: '', label: 'Official Shop' }
   ];
 
   function currentPage() {
@@ -99,7 +99,7 @@
           '<div class="foot-logo"><img src="' + LOGO_SRC + '" alt="BLM48"></div>' +
           '<div class="foot-slot" id="footSlot"></div>' +
           '<div class="foot-links">' +
-            '<a href="https://blm48-membership.vercel.app/" target="_blank" rel="noopener">BLM48 Membership</a>' +
+            '<a href="https://blooming48-memberships.vercel.app/" target="_blank" rel="noopener">BLM48 Membership</a>' +
             '<a href="about">About BLM48</a>' +
           '</div>' +
           '<div class="foot-company">BLM48</div>' +
